@@ -7,10 +7,10 @@ INPUT  one clause per line  each literal is a sign then a letter
        terminate the whole formula with a full stop character
        example  the formula  (x1 or not x2) and (not x1) and (x2)  is written
        ```
-           +a-b
-           -a
-           +b
-           .
+           plus a minus b
+           minus a
+           plus b
+           full_stop
        ```
 OUTPUT either  UNSAT  or  SAT  followed by a line giving a satisfying model
        in the same literal syntax  eg  `-a+b` means a false b true
