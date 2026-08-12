@@ -13,7 +13,7 @@ INPUT  one clause per line  each literal is a sign then a letter
            full_stop
        ```
 OUTPUT either  UNSAT  or  SAT  followed by a line giving a satisfying model
-       in the same literal syntax  eg  `-a+b` means a false b true
+       in the same literal syntax  eg  `minus a plus b` means a false b true
 
 Requires an interpreter with 8 bit wrapping cells and a tape of at least
 32 times (28 plus number of literals plus number of clauses) cells
